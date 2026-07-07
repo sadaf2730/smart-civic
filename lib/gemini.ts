@@ -17,10 +17,18 @@ export async function getGeminiChatResponse(prompt: string, history: { role: 'us
     const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash' });
     
     // Convert history format to Gemini SDK format
-    const formattedHistory = history.map(msg => ({
+    let formattedHistory = history.map(msg => ({
       role: msg.role === 'model' ? 'model' : 'user',
       parts: [{ text: msg.parts[0] || '' }],
     }));
+
+    // Ensure history always begins with a user role
+    const firstUserIndex = formattedHistory.findIndex(msg => msg.role === 'user');
+    if (firstUserIndex !== -1) {
+      formattedHistory = formattedHistory.slice(firstUserIndex);
+    } else {
+      formattedHistory = [];
+    }
 
     const chat = model.startChat({
       history: formattedHistory,
