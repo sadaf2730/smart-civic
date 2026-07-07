@@ -1,36 +1,119 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Smart-Civic 🚀
 
-## Getting Started
+An AI-powered civic assistance platform designed to help citizens access information, understand government procedures, and receive intelligent assistance through an AI assistant.
 
-First, run the development server:
+## 🌟 Project Overview
+
+Smart-Civic is an AI-driven civic engagement platform that simplifies access to important civic information.
+
+The platform helps citizens get quick answers to government service-related queries, understand application processes, and receive guidance for civic issues using Google Gemini AI.
+
+## ✨ Features
+
+### 🤖 AI Civic Assistant
+
+* Provides intelligent AI-generated responses for civic-related queries.
+* Helps users understand government procedures and required documentation.
+* Powered by Google Gemini AI.
+
+### 📝 Smart Complaint Assistance
+
+* Helps users describe and organize civic complaints.
+* Provides structured guidance for reporting civic issues.
+
+### 🌐 User-Friendly Interface
+
+* Clean and responsive web interface.
+* Simple navigation for better user experience.
+
+### 🔐 Secure API Management
+
+* Uses environment variables for API key management.
+* Keeps sensitive credentials secure and separate from source code.
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+
+### Backend / AI Integration
+
+* Next.js API Routes
+* Google Gemini API
+
+### Development & Deployment Tools
+
+* Git & GitHub
+* Vercel (Deployment)
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/sadaf2730/smart-civic.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd smart-civic
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env.local` file in the root directory:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+### 5. Run the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🌍 Live Demo
 
-## Learn More
+Coming soon — deployment in progress.
 
-To learn more about Next.js, take a look at the following resources:
+## 🔗 Links
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### GitHub Repository
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+https://github.com/sadaf2730/smart-civic
 
-## Deploy on Vercel
+### Live Website
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Coming soon.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🚀 Future Enhancements
+
+* Multi-language support
+* Voice-based civic assistant
+* Real-time complaint tracking
+* Integration with more civic services
+* Mobile application support
+
+## 👥 Team
+
+Developed as a hackathon project to build smarter and more accessible civic services using Artificial Intelligence.
+
+---
