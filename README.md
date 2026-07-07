@@ -92,7 +92,7 @@ http://localhost:3000
 
 ## 🌍 Live Demo
 
-Coming soon — deployment in progress.
+https://smart-civic-five.vercel.app/
 
 ## 🔗 Links
 
